@@ -1,0 +1,26 @@
+{
+  "family": "shripali-ayurweda",
+  "networkMode": "awsvpc",
+  "containerDefinitions": [
+    {
+      "name": "shripali-ayurweda",
+      "image": "203918842488.dkr.ecr.ap-south-1.amazonaws.com/sripali:latest",
+      "essential": true,
+      "memory": 512,
+      "cpu": 256,
+      "portMappings": [
+        {
+          "containerPort": 80,
+          "hostPort": 80
+        }
+      ]
+    }
+  ],
+  "requiresCompatibilities": [
+    "FARGATE"
+  ],
+  "cpu": "256",
+  "memory": "512",
+  "executionRoleArn": "arn:aws:iam::203918842488:role/ecsTaskExecutionRole",
+  "taskRoleArn": ""
+}
